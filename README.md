@@ -1,7 +1,7 @@
 # ExpNo 8: Solve Cryptarithmetic Problem, a CSP (Constraint Satisfaction Problem) Using Python
 
-### Name: K RAGAPRIYAN
-### Register Number/Staff ID: 212225040323
+### Name: JAYASEELAN U
+### Register Number212223220039
 
 ## Aim
 To solve a Cryptarithmetic Problem, a Constraint Satisfaction Problem (CSP), using Python.
